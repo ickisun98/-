@@ -1,0 +1,6 @@
+
+{
+  "name": "臺南市胃癌防治醫療資源網",
+  "description": "提供民眾查詢臺南市公費胃癌篩檢、胃鏡檢查及除菌治療之醫療院所資訊，介面清晰友善，守護您的胃部健康。",
+  "requestFramePermissions": ["geolocation"]
+}
